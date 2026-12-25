@@ -24,3 +24,6 @@ button:not(.nm){border-radius:3px}button:not(.nm):not(.s):not(:disabled):hover{f
 #po ol>li::marker{font-family:Grenze,serif;font-weight:600;color:var(--wood);font-size:1.2em}
 .pick :focus-visible{outline-color:var(--bench)}
 @media(max-width:700px){main{padding-top:112px}h1{font-size:2rem}}
+
+/* onglets et vues, posés directement sur le bois : fond clair pour rester lisibles */
+#barre button.s:not([aria-selected=true]),:is(#vues,#mvues) button.s:not([aria-pressed=true]){background:var(--card);color:var(--ink)}

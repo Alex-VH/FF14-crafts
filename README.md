@@ -4,7 +4,7 @@
 
 **Trouve ce qui rapporte le plus de gils sur ton monde : crafts, butin d'instance et monnaies spéciales.**
 
-### 👉 [Ouvrir l'outil](https://TON-PSEUDO.github.io/TON-DEPOT/)
+### 👉 [Ouvrir l'outil](https://alex-vh.github.io/FF14-crafts/)
 
 Gratuit · Sans compte · Rien à installer · Mondes **Light** et **Chaos**
 
@@ -37,11 +37,20 @@ Gratuit · Sans compte · Rien à installer · Mondes **Light** et **Chaos**
 
 ## 🎨 Styles
 
-Deux styles sont intégrés : **Classique** et **La Guilde des artisans**. Tu les choisis en haut de la page.
+Trois styles sont intégrés : **Classique**, **La Guilde des artisans** et **Marché de Noël**. Tu les choisis en haut de la page.
 
-D'autres fichiers sont disponibles dans le dossier [`styles`](styles) :
+![Aperçu de six styles](styles.jpg)
 
-1. Ouvre le fichier `.css` voulu et télécharge-le.
+Les autres sont à télécharger :
+
+| Style | Fichier |
+|---|---|
+| Atelier et verdure | [`atelier_et_verdure.css`](styles/atelier_et_verdure.css) |
+| Atelier sylvestre enchanté | [`atelier_sylvestre_enchante.css`](styles/atelier_sylvestre_enchante.css) |
+| Le Cabinet du maître artisan | [`cabinet_du_maitre_artisan.css`](styles/cabinet_du_maitre_artisan.css) |
+| La Maison des chats | [`la_maison_des_chats.css`](styles/la_maison_des_chats.css) |
+
+1. Ouvre le fichier voulu, puis clique sur l'icône de téléchargement (« Download raw file »).
 2. Dans l'outil, clique sur **Charger un style** et sélectionne-le.
 
 Il reste enregistré dans ton navigateur. **Retirer ce style** l'enlève.
@@ -133,7 +142,7 @@ Seuls les centres de données européens Light et Chaos sont gérés.
 
 ## 🐛 Un bug, une idée ?
 
-Signale-le sur le Discord où tu as trouvé le lien, ou dans l'onglet **Issues** de cette page. Précise ton navigateur et l'onglet concerné, et ajoute une capture si possible.
+Signale-le sur le Discord où tu as trouvé le lien, ou dans l'onglet [**Issues**](https://github.com/Alex-VH/FF14-crafts/issues) de cette page. Précise ton navigateur et l'onglet concerné, et ajoute une capture si possible.
 
 ## 🙏 Sources
 
